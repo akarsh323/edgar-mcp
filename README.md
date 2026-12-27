@@ -4,6 +4,11 @@
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/protocol-MCP-informational)](https://modelcontextprotocol.io)
 
+> **Finding.** With the same agent and the same 24 questions, task-shaped tools
+> used 430 tokens per question and thin endpoint wrappers used 70,927. With
+> tool output capped at 16 KiB, the wrappers fell from 100% to 0%. Measured
+> with a scripted reference agent; see [Evaluation](#evaluation).
+
 **An [MCP](https://modelcontextprotocol.io) server for SEC EDGAR filings and
 XBRL financial data, plus an evaluation that measures whether its tool design
 actually helps an agent.**
